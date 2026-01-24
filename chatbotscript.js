@@ -15,7 +15,7 @@
             bottom: 20px;
             right: 20px;
             z-index: 1000;
-            display: flex;
+            display: none;
             width: 380px;
             height: 600px;
             background: var(--chat--color-background);
@@ -500,5 +500,4 @@
             chatContainer.classList.remove('open');
         });
     });
-
 })();
